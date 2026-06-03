@@ -1,0 +1,17 @@
+.git
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv
+venv
+tests
+.env
+.env.*
+team_knowledge_base.db
+test_suite.db
+postgres_data
+team_knowledge_base_api.egg-info
+.pytest_tmp
